@@ -13,7 +13,7 @@ Hi!, I'm Shaun.
 - 👀 I'm interested in ... Linux, coding, networking and AI
 - ❤️ I'm passionate about ... Open-source, free-software and technology in general
 - 🥳 I'm really into ... Digital painting, music, audio engineering, and forever perfecting my Neovim config 
-- 🎸 I'm usually listening to ... Rock or Metal (ask me about my favourite band)
+- 🎸 I'm usually listening to ... Rock or metal (ask me about my favourite band)
 
 <!--
 **sjclayton/sjclayton** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
